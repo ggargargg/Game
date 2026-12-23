@@ -1,0 +1,92 @@
+[
+  {
+    "id": "android",
+    "downloadUrl": "https://download.unity3d.com/download_unity/96770f904ca7/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-2022.3.62f3.exe",
+    "integrity": "",
+    "downloadSize": 477136248,
+    "destination": "{UNITY_PATH}",
+    "renameFrom": "",
+    "renameTo": ""
+  },
+  {
+    "id": "android-open-jdk-11.0.14.1+1",
+    "downloadUrl": "https://download.unity3d.com/download_unity/open-jdk/open-jdk-win-x64/jdk11.0.14.1-1_85218201fea144521d643808d167605d6d46cd4fe44ee4001991a3a4b76fdd64.zip",
+    "integrity": "",
+    "downloadSize": 120395628,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/OpenJDK",
+    "renameFrom": "",
+    "renameTo": ""
+  },
+  {
+    "id": "android-sdk-ndk-tools",
+    "downloadUrl": "https://dl.google.com/android/repository/sdk-tools-windows-4333796.zip",
+    "integrity": "",
+    "downloadSize": 156136858,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK",
+    "renameFrom": "",
+    "renameTo": ""
+  },
+  {
+    "id": "android-ndk-r23b",
+    "downloadUrl": "https://dl.google.com/android/repository/android-ndk-r23b-windows.zip",
+    "integrity": "sha1-6e3fb50022c611a2b13d02f5de5c21cc7206a298",
+    "downloadSize": 788638042,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/NDK",
+    "renameFrom": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/NDK/android-ndk-r23b",
+    "renameTo": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/NDK"
+  },
+  {
+    "id": "android-sdk-build-tools-34.0.0",
+    "downloadUrl": "https://dl.google.com/android/repository/build-tools_r34-windows.zip",
+    "integrity": "sha1-62cfde1b6fcc3ad12a4d2ba1b537e752768bfd47",
+    "downloadSize": 58253258,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/build-tools",
+    "renameFrom": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/build-tools/android-14",
+    "renameTo": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/build-tools/34.0.0"
+  },
+  {
+    "id": "android-sdk-platform-tools-32.0.0",
+    "downloadUrl": "https://dl.google.com/android/repository/platform-tools_r32.0.0-windows.zip",
+    "integrity": "",
+    "downloadSize": 12033552,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK",
+    "renameFrom": "",
+    "renameTo": ""
+  },
+  {
+    "id": "android-sdk-platforms-34",
+    "downloadUrl": "https://dl.google.com/android/repository/platform-34-ext7_r02.zip",
+    "integrity": "sha1-f09b07da8aea238a81b71d6fedb815e13aa13e58",
+    "downloadSize": 63180079,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/platforms",
+    "renameFrom": "",
+    "renameTo": ""
+  },
+  {
+    "id": "android-sdk-platforms-35",
+    "downloadUrl": "https://dl.google.com/android/repository/platform-35_r01.zip",
+    "integrity": "",
+    "downloadSize": 64281654,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/platforms",
+    "renameFrom": "",
+    "renameTo": ""
+  },
+  {
+    "id": "android-sdk-platforms-36",
+    "downloadUrl": "https://dl.google.com/android/repository/platform-36_r02.zip",
+    "integrity": "sha1-2c1a80dd4d9f7d0e6dd336ec603d9b5c55a6f576",
+    "downloadSize": 65878410,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/platforms",
+    "renameFrom": "",
+    "renameTo": ""
+  },
+  {
+    "id": "android-sdk-command-line-tools-6.0",
+    "downloadUrl": "https://dl.google.com/android/repository/commandlinetools-win-8092744_latest.zip",
+    "integrity": "sha384-6GxY+DdT0kW+u6YxLeijGDgzUR+rDn4K4f33Q/awCCRT+WarEskTttnkiAFsukA1",
+    "downloadSize": 119629490,
+    "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmdline-tools",
+    "renameFrom": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmdline-tools/cmdline-tools",
+    "renameTo": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmdline-tools/6.0"
+  }
+]
